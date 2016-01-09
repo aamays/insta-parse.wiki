@@ -20,3 +20,14 @@ This wiki covers a range of topics to serve as a primer for building data driven
 
 - No prior knowledge of Prase is required
 - Some basic iOS development knowledge is helpful (but not required)
+
+## Structure
+
+## Environment
+
+- Operating System: OS X El Capitan v10.11
+- Xcode v7.1/Swift 2.1
+- iOS v9.1
+- Parse iOS SDK 1.12.0 (from [Cocoapods](https://cocoapods.org/pods/Parse))
+Devices
+- iPhone 6 Simulator
