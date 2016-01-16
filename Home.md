@@ -18,7 +18,7 @@ This wiki covers a range of topics to serve as a primer for building data driven
 
 ## Audience
 
-- No prior knowledge of Prase is required
+- **NO** prior knowledge of Prase is required
 - Some basic iOS development knowledge is helpful (but not required)
 
 ## Structure
