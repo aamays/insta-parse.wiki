@@ -1,0 +1,1 @@
+This wiki page covers parse registration process and creating an application in it.
